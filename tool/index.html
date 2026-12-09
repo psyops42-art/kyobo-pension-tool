@@ -78,8 +78,7 @@ html{scroll-padding-top:68px}
 .sc.loss h3 i{background:#7a8191}.sc.gain h3 i{background:var(--green)}
 .sc p{margin:4px 0 12px;font-size:15px;color:var(--mute)}
 .bars{display:flex;align-items:flex-end;gap:2px;height:46px}
-.bars span{flex:1;height:100%;border-radius:2px;background:var(--navyf)}
-:root[data-theme=dark] .bars span{background:#8fb0ff}
+.bars span{flex:1;height:100%;border-radius:2px;background:light-dark(#d4a12a,#e3bb4d)}
 .bars span.x{background:var(--green)}
 .bars span.o{background:transparent;border:1px dashed var(--line)}
 .axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
@@ -146,16 +145,16 @@ html{scroll-padding-top:68px}
  </div>
  <div class="dots" id="dots" role="group" aria-label="연금 3총사 넘기기"><button aria-label="1번 카드" aria-pressed="true"></button><button aria-label="2번 카드" aria-pressed="false"></button><button aria-label="3번 카드" aria-pressed="false"></button></div>
 
- <div class="segtabs" role="group" aria-label="시나리오"><button id="tLoss" aria-pressed="true">손실이 발생한 경우</button><button id="tGain" aria-pressed="false">수익이 발생한 경우</button></div>
+ <div class="segtabs" role="group" aria-label="시나리오"><button id="tGain" aria-pressed="true">수익이 발생한 경우</button><button id="tLoss" aria-pressed="false">손실이 발생한 경우</button></div>
  <div class="flow">
-  <div class="sc loss on"><h3><i>−</i>손실이 발생한 경우</h3><p>투자 손실이 있어도 20년간 연금 지급을 보증</p><div class="bars" id="barLoss"></div><div class="axis"><span>연금개시</span><span>20년 보증</span></div></div>
-  <div class="sc gain"><h3><i>+</i>수익이 발생한 경우</h3><p>20년 후에도 적립금이 남아 있으면 연금 추가 지급</p><div class="bars" id="barGain"></div><div class="axis"><span>연금개시</span><span>20년 이후 적립금 소진 시까지</span></div></div>
+  <div class="sc gain on"><h3><i>+</i>수익이 발생한 경우</h3><p>20년 후에도 적립금이 남아 있으면 연금 추가 지급</p><div class="bars" id="barGain"></div><div class="axis"><span>연금개시</span><span>20년 이후 적립금 소진 시까지</span></div></div>
+  <div class="sc loss"><h3><i>−</i>손실이 발생한 경우</h3><p>투자 손실이 있어도 20년간 연금 지급을 보증</p><div class="bars" id="barLoss"></div><div class="axis"><span>연금개시</span><span>20년 보증</span></div></div>
  </div>
 <style>
 .key{margin-top:26px;padding:16px 18px;border-radius:14px;background:var(--navyf);color:#fff;font-size:17px;font-weight:700}
 .key small{display:block;font-weight:400;font-size:14px;color:#c9d4f2;margin-top:2px}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
-.num{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px;align-items:start}
+.num{border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .num span{font-size:13px;color:var(--mute)}
 .num b{display:block;font-size:clamp(18px,2vw,22px);line-height:1.25;margin:2px 0}
 .num small{font-size:13px;color:var(--mute)}
@@ -180,7 +179,7 @@ html{scroll-padding-top:68px}
  .flow .sc:not(.on){display:none}
  .nums{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding:0 max(5vw,16px);scroll-padding-inline:max(5vw,16px);scrollbar-width:none}
  .nums::-webkit-scrollbar{display:none}
- .num{flex:0 0 46%;scroll-snap-align:start}
+ .num{flex:0 0 66%;scroll-snap-align:start;align-self:flex-start;padding:9px 13px}
 }
 </style>
  <p class="key">보증하는 것은 ‘연금 지급’입니다. 원금이나 수익률 보장이 아닙니다.<small>임의해지하면 그 시점의 적립금을 지급하므로 원금손실이 생길 수 있습니다.</small></p>
