@@ -37,6 +37,17 @@ h2{font-size:clamp(24px,3vw,30px);font-weight:800;line-height:1.15}
 .btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .small{font-size:13px;color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.dp summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700;min-height:28px}
+.dp summary::-webkit-details-marker{display:none}
+.dp summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .15s;opacity:.6}
+.dp[open] summary::after{transform:rotate(-135deg)}
+.dp .ii{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;font-size:13px;font-weight:800;font-style:normal}
+.dpm{margin:14px 0 0;font-size:16px;font-weight:700}
+.dps{margin:6px 0 0;font-size:14px;line-height:1.7}
+.dpb{display:inline-block;margin-top:14px;padding:6px 12px;border:1.5px solid currentColor;border-radius:8px;font-size:13px;font-weight:800;letter-spacing:.02em}
+.dpz{padding:clamp(28px,4vw,48px) max(5vw,16px)}
+.dp{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;color:var(--ink)}
+.dps{color:var(--mute)}.dpb{color:var(--mute)}
 </style>
 </head>
 <body>
@@ -271,6 +282,13 @@ footer p{margin:0 0 6px;max-width:1120px;margin-inline:auto}
 </div>
 </section>
 
+<section class="dpz" aria-label="예금자보호 안내"><div class="wrap">
+ <details class="dp" open><summary><span class="ii" aria-hidden="true">i</span>예금자보호 안내</summary>
+  <p class="dpm">이 금융상품은 예금자보호법에 따라 보호되지 않습니다.</p>
+  <p class="dps">보증형 실적배당보험은 특별계정에서 운용되며, 운용실적에 따른 이익과 손실은 가입자에게 귀속됩니다. ‘보증형’ 선택 시 보증하는 것은 지급보증기간(20년) 중 월 연금액 지급이며, 원금이나 수익률을 보장하지 않습니다. 중도해지 시 해지환급금은 납입보험료보다 적을 수 있습니다.</p>
+  <span class="dpb">예금자보호 비대상 상품</span>
+ </details>
+</div></section>
 <footer>
  <p><b style="color:var(--ink)">작성기준일 2026.12.09</b></p>
  <p>심의·확인 · 상품안내장: 생명보험협회 심의필 제2026-12924호(2026.11.26~2027.11.25), 준법감시인확인필 4-2611-10 · 광화문편지: 생명보험협회 심의필 제2026-12923호(2026.11.26~2027.11.25), 준법감시인확인필 4-2611-9 · 은퇴동향리포트 제25호: 준법감시인확인필 4-2611-12 · 유튜브 영상: 준법심의 완료 · 상담 Q&amp;A: 사내 교육용 보증형 실적배당보험 Q&amp;A(2026.11) 기준</p>
