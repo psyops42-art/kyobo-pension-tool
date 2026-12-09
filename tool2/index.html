@@ -109,7 +109,7 @@ h2{font-size:clamp(26px,3.4vw,32px);font-weight:800;line-height:1.3}
 .key{margin:12px 0 0;padding:18px 20px 18px 58px;border-radius:var(--r);background:var(--greenbg);border:1px solid #c7e6c9;color:var(--ink);font-size:17px;font-weight:700;position:relative;line-height:1.5}
 .key::before{content:"!";position:absolute;left:20px;top:18px;width:26px;height:26px;border-radius:50%;background:var(--greenL);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800}
 .key small{display:block;font-weight:500;font-size:14px;color:var(--sub);margin-top:2px}
-.nums{margin-top:12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.nums{margin-top:12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
 .num{background:#f5f7fa;border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
 .num span{font-size:13px;color:var(--mute)}
 .num b{font-size:17px;line-height:1.35}
@@ -216,9 +216,10 @@ footer p{margin:0 0 6px;max-width:960px;margin-inline:auto;line-height:1.65}
  .segtabs button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
  .flow{grid-template-columns:minmax(0,1fr);margin-top:8px}
  .flow .sc:not(.on){display:none}
- .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
- .num{padding:12px 14px}
- .num b{font-size:15px}
+ .nums{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;margin-inline:calc(-1*max(5vw,18px));padding:0 max(5vw,18px) 4px;scroll-padding-inline:max(5vw,18px);scrollbar-width:none}
+ .nums::-webkit-scrollbar{display:none}
+ .num{flex:0 0 76%;scroll-snap-align:start;padding:14px 16px}
+ .num b{font-size:16px}
  .tgrid{grid-template-columns:minmax(0,1fr)}
  .faq{padding:2px 18px}
 }
