@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>교보 보증형 실적배당형보험 상담 Tool(내부 직원용)</title>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://psyops42-art.github.io/kyobo-pension-tool/tool2/">
+<meta property="og:title" content="교보 보증형 실적배당형보험 상담 Tool(내부 직원용)">
+<meta property="og:description" content="연금의 완성 · 상품 한눈에, 추천 고객, 콘텐츠 카톡 발송, 상담 Q&amp;A">
+<meta property="og:image" content="https://psyops42-art.github.io/kyobo-pension-tool/tool2/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="claude:search" content="교보생명 퇴직연금 보증형 실적배당보험을 '연금의 완성'이라는 주제로 정리한 법인매니저용 상담 허브입니다. 상단 바로가기 메뉴와 연금 3총사 요약, 핵심 숫자, 주제별 상담 Q&A, 고객 유형별 상담 화법과 추천 콘텐츠, 영상·안내장·광화문편지·리포트 공유, 상담 Q&A를 한 화면에 담았습니다. 각 콘텐츠는 링크 하나가 든 카카오톡 메시지로 바로 복사·공유할 수 있습니다. 세일즈 키트, 상담 가이드라고도 부릅니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* v2 · soft fintech: white page, airy gradient hero card, pill tabs, white cards with soft shadow,
+   blue eyebrow + bold headline section heads, dark tooltip chips with yellow highlight */
+:root{color-scheme:light;--bg:#fff;--page:#f5f6f8;--ink:#242424;--sub:#555b63;--mute:#868d96;--line:#e6e8eb;--card:#fff;
+ --blue:#3478f6;--bluebg:#eaf2ff;--blue2:#8fb6fa;--green:#23863a;--greenL:#3b9b46;--greenbg:#ecf7ec;--mint:#c9eeb4;--chip:#333d4b;--hd:#2c4434;
+ --navy:#121c72;--brown:#b0640e;--brownbg:#fff4e5;--stamp:#d6322f;--r:22px;--sh:0 2px 10px rgba(25,31,40,.05),0 8px 28px rgba(25,31,40,.06)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;letter-spacing:-.025em;text-wrap:balance}
+.wrap{max-width:960px;margin:0 auto}
+.band{padding:clamp(44px,7vw,88px) max(5vw,18px) 0}
+.eb{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--green)}
+h2{font-size:clamp(26px,3.4vw,32px);font-weight:800;line-height:1.3}
+.lead{color:var(--sub);margin:10px 0 0;font-size:16px}
+.small{font-size:13px;color:var(--mute)}
+.btn{min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#f2f4f6;color:var(--sub);font:inherit;font-weight:700;cursor:pointer;display:inline-grid;place-items:center;text-decoration:none;transition:background .15s}
+.btn:hover{background:#e8ebee}
+.btn.go{background:#1f8b3d;color:#fff}.btn.go:hover{background:#18772f}
+.btn:focus-visible,summary:focus-visible,a:focus-visible,.chip:focus-visible{outline:3px solid var(--blue2);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* hero */
+.top{padding:clamp(14px,3vw,28px) max(5vw,18px) 0}
+.hcard{position:relative;max-width:960px;margin:0 auto;border-radius:28px;padding:clamp(36px,6vw,64px) clamp(20px,5vw,56px) clamp(26px,4vw,40px);text-align:center;overflow:hidden;
+ background:linear-gradient(180deg,#e3f1ff 0%,#e6e6fb 46%,#f6f8ff 82%,#fff 100%)}
+.hcard>*:not(.curve):not(.stamp){position:relative;z-index:1}
+.curve{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hcard .eyebrow{margin:0;font-size:15px;font-weight:700;color:var(--sub)}
+.hcard h1{margin:12px 0 0;font-size:clamp(38px,7vw,64px);font-weight:800;line-height:1.12;color:#191f28}
+.hcard h1 em{font-style:normal;color:#2a6af0}
+.hcard .sub{margin:14px auto 0;max-width:30em;font-size:clamp(16px,2vw,19px);color:var(--sub);line-height:1.6}
+.hcard .sub b{color:#191f28}
+.stamp{position:absolute;top:18px;right:18px;z-index:3;transform:rotate(-8deg);background:#fff;border:3px double var(--stamp);border-radius:10px;padding:5px 12px 4px;color:var(--stamp);text-align:center;line-height:1.1;box-shadow:0 4px 14px rgba(0,0,0,.08);pointer-events:none;user-select:none}
+.stamp b{display:block;font-size:20px;font-weight:900;letter-spacing:.16em;margin-right:-.16em}
+.stamp span{display:block;font-size:11px;font-weight:700;border-top:1.5px solid var(--stamp);margin-top:3px;padding-top:2px}
+/* hero chart */
+.hviz{position:relative;max-width:520px;margin:clamp(26px,4vw,38px) auto 0;padding-top:62px}
+.hbars{display:flex;align-items:flex-end;gap:4px;height:120px}
+.hbars i{flex:1;height:72%;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,#5b8cff,#2a6af0)}
+.hbars i.x{background:linear-gradient(180deg,#45d08a,#14a05a)}
+.hbars i:nth-child(-n+20){animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.htrack{position:relative;height:8px;margin-top:8px;border-radius:99px;background:#d6dfee}
+.htrack::before{content:"";position:absolute;left:0;top:0;bottom:0;width:83.3%;border-radius:99px;background:#b9cdf5}
+.hax{display:flex;justify-content:space-between;margin-top:8px;font-size:13px;color:var(--mute)}
+.hax span:nth-child(2){margin-left:auto;margin-right:9%}
+.tip{position:absolute;top:0;transform:translateX(-50%);background:var(--chip);color:#fff;font-size:13px;font-weight:700;padding:6px 11px;border-radius:9px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.tip em{font-style:normal;color:#ffd84d}
+.tip::after{content:"";position:absolute;left:50%;bottom:-5px;width:10px;height:10px;background:var(--chip);transform:translateX(-50%) rotate(45deg);border-radius:2px}
+.tip.t1{left:42%}.tip.t2{left:auto;right:-2px;top:22px;transform:none}.tip.t2::after{left:auto;right:18px;transform:rotate(45deg)}
+.hnote{margin:14px 0 0;font-size:12px;color:var(--mute)}
+@keyframes rise{from{transform:scaleY(.2);transform-origin:bottom;opacity:.4}to{transform:scaleY(1);transform-origin:bottom;opacity:1}}
+/* feature strip */
+.feat{position:relative;z-index:2;max-width:960px;margin:-2px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:22px 24px}
+.feat div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;text-align:left}
+.feat svg{width:40px;height:40px}
+.feat b{display:block;font-size:16px;line-height:1.35}
+.feat span{font-size:13px;color:var(--mute);line-height:1.45}
+
+/* pill nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);box-shadow:0 6px 16px -12px rgba(25,31,40,.25);padding:10px max(5vw,18px);margin-top:clamp(26px,4vw,40px)}
+.nav .in{max-width:960px;margin:0 auto;display:flex;justify-content:center}
+.nav .links{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav .links::-webkit-scrollbar{display:none}
+.nav .links a{flex:none;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid #dfe3e8;color:#4e5968;text-decoration:none;font-size:15px;font-weight:700;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.nav .links a:hover{border-color:#a9d6b2;color:#1f8b3d}
+.nav .links a.on{background:#1f8b3d;border-color:#1f8b3d;color:#fff}
+
+/* 상품 한눈에 */
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.p{position:relative;background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:22px 20px 20px;display:flex;flex-direction:column;gap:4px;border:2px solid transparent}
+.p .k{font-size:13px;font-weight:700;color:var(--mute)}
+.p h3{font-size:20px;line-height:1.3;margin-top:4px}
+.p h3 small{display:block;font-size:13px;font-weight:600;color:var(--mute);margin-top:2px}
+.p .v{font-size:clamp(19px,2.1vw,22px);font-weight:800;line-height:1.3;margin-top:10px}
+.p sup{font-size:.5em;vertical-align:.9em;margin-left:1px}
+.p .for{margin-top:auto;padding-top:12px;font-size:14px;color:var(--sub)}
+.p.c{border-color:var(--greenL)}.p.c .v{color:var(--green)}
+.p.b .v{color:var(--brown)}.p.a .v{color:var(--navy)}
+.new{background:var(--greenL);color:#fff;font-size:11px;font-weight:800;padding:2px 7px;border-radius:99px;margin-right:6px;vertical-align:1px}
+.dots,.segtabs{display:none}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.sc{background:#f7f9fc;border-radius:var(--r);padding:22px 20px 18px}
+.sc h3{font-size:18px;display:flex;align-items:center}
+.sc h3 i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;margin-right:8px;color:#fff;font-size:14px}
+.sc.gain h3 i{background:var(--greenL)}.sc.loss h3 i{background:#8b95a1}
+.sc p{margin:4px 0 16px;font-size:15px;color:var(--sub)}
+.bars{display:flex;align-items:flex-end;gap:3px;height:56px}
+.bars span{flex:1;height:100%;border-radius:4px 4px 2px 2px;background:#5a95ea}
+.bars span.x{background:#5cb85c}
+.bars span.o{background:transparent;border:1.5px dashed #c5ccd6}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:8px}
+.key{margin:12px 0 0;padding:18px 20px 18px 58px;border-radius:var(--r);background:var(--greenbg);border:1px solid #c7e6c9;color:var(--ink);font-size:17px;font-weight:700;position:relative;line-height:1.5}
+.key::before{content:"!";position:absolute;left:20px;top:18px;width:26px;height:26px;border-radius:50%;background:var(--greenL);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800}
+.key small{display:block;font-weight:500;font-size:14px;color:var(--sub);margin-top:2px}
+.nums{margin-top:12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.num{background:#f5f7fa;border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.num span{font-size:13px;color:var(--mute)}
+.num b{font-size:17px;line-height:1.35}
+.num small{font-size:12px;color:var(--mute);line-height:1.45}
+.fine{margin-top:14px;font-size:13px;color:var(--mute)}
+.fine summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center;list-style:none}
+.fine summary::-webkit-details-marker{display:none}
+.fine summary::after{content:"›";margin-left:6px;font-size:16px;transform:rotate(90deg);transition:transform .15s}
+.fine[open] summary::after{transform:rotate(-90deg)}
+.fine p{margin:4px 0 0;line-height:1.65}
+
+/* 추천 */
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.t{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:22px 20px 20px;display:flex;flex-direction:column;gap:12px}
+.t h3{font-size:19px;line-height:1.4}
+.t h3 em{font-style:normal;color:var(--green)}
+.say{margin:0;padding:12px 14px;background:#f7f9fc;border-radius:14px;font-size:15px;color:var(--sub)}
+.say::before{content:"상담 화법";display:table;font-size:12px;font-weight:700;color:var(--green);background:var(--greenbg);border-radius:99px;padding:1px 8px;margin-bottom:6px}
+.rec{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center}
+.rec b{display:block;font-size:15px;line-height:1.4}
+.rec span{font-size:13px;color:var(--mute)}
+.acts{display:flex;gap:8px;margin-top:auto}
+.acts .btn{flex:1}
+
+/* 콘텐츠 공유 */
+.list{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.row{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:center;padding:14px;background:var(--card);border-radius:var(--r);box-shadow:var(--sh)}
+.row .info b{display:block;font-size:16px;line-height:1.4}
+.row .info span{font-size:13px;color:var(--mute)}
+.row .acts{margin-top:10px}
+.row .acts .btn{min-height:40px;font-size:14px;flex:0 1 auto;padding:0 16px}
+.th{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#dfe7f5}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.th .fb{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:8px 10px;color:#fff;background:linear-gradient(135deg,#121c72,#3b9b46)}
+.th .fb b{font-size:13px;line-height:1.25}
+.th .fb svg{align-self:flex-end}
+.th .len{position:absolute;right:6px;bottom:6px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:12px;padding:0 6px;border-radius:6px}
+.rec .th .fb svg,.row .th .fb svg{display:none}
+.warn{display:block;margin-top:4px;font-size:13px;font-weight:600;color:var(--brown)}
+.soon{margin:16px 0 0;padding:14px 18px;border-radius:16px;background:#f7f9fc;font-size:14px;color:var(--mute)}
+
+/* Q&A */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #dfe3e8;background:#fff;color:#4e5968;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:border-color .15s,color .15s}
+.chip:hover{border-color:#8b95a1;color:#191f28}
+.chip[aria-pressed=true]{background:#191f28;border-color:#191f28;color:#fff}
+.faq{margin-top:14px;background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:4px 22px}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq details:last-child{border-bottom:0}
+.faq summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;align-items:flex-start;gap:10px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";flex:none;color:var(--green);font-weight:800}
+.faq summary::after{content:"›";margin-left:auto;flex:none;color:var(--mute);font-size:20px;line-height:1;transform:rotate(90deg);transition:transform .15s}
+.faq details[open] summary::after{transform:rotate(-90deg)}
+.faq p{margin:10px 0 0 22px;font-size:15px;color:var(--sub)}
+.faq .show{margin:12px 0 0 22px;min-height:40px;font-size:14px;background:var(--greenbg);color:var(--green)}
+.tbd{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--brownbg);color:var(--brown);vertical-align:2px;white-space:nowrap}
+.faq summary .tbd{margin-left:2px}
+
+footer{margin-top:clamp(40px,6vw,64px);padding:28px max(5vw,18px) 110px;background:var(--page);font-size:13px;color:var(--mute)}
+footer p{margin:0 0 6px;max-width:960px;margin-inline:auto;line-height:1.65}
+
+/* bottom sheet CTA */
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:12px max(5vw,18px) calc(12px + env(safe-area-inset-bottom));background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -6px 24px rgba(25,31,40,.08)}
+.cta .in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cta a{min-height:52px;border-radius:14px;font-size:16px}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(25,31,40,.55);display:none;place-items:end center;padding:0;z-index:20}
+.modal.on{display:grid}
+.box{background:#fff;color:var(--ink);border-radius:24px 24px 0 0;padding:20px;width:min(520px,100%);max-height:92vh;overflow:auto;display:flex;flex-direction:column;gap:12px}
+@media(min-width:761px){.modal{place-items:center;padding:12px}.box{border-radius:24px}}
+.box .hd{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.box .hd b{font-size:18px}
+.chat{background:#b2c7da;border-radius:16px;padding:12px}
+.bubble{background:#fee500;color:#191919;border-radius:4px 14px 14px 14px;padding:10px 12px;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.bubble a{color:#1a4fd6}
+.lp{margin-top:8px;background:#fff;border-radius:10px;overflow:hidden;width:min(260px,100%);color:#191919}
+.lp .th{border-radius:0}
+.lp div.t{padding:8px 10px 2px;font-size:14px;font-weight:600;line-height:1.35}
+.lp div.u{padding:0 10px 8px;font-size:12px;color:#777}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.two .btn{min-height:52px;border-radius:14px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);opacity:0;background:var(--chip);color:#fff;padding:10px 18px;border-radius:999px;font-size:15px;transition:.25s;z-index:30;pointer-events:none;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media(max-width:860px){.list{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+ .feat{grid-template-columns:minmax(0,1fr);gap:16px;margin:12px max(0px,0px) 0;padding:20px}
+ .stamp{top:16px;right:16px}.stamp b{font-size:16px}.stamp span{font-size:10px}
+ .hcard{padding-top:84px}.dbr{display:none}
+ .hviz{padding-top:92px}
+ .tip{font-size:12px;padding:5px 10px}.tip.t1{left:36%;top:0}.tip.t2{top:46px}
+ .nav .in{justify-content:flex-start}
+ .trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:calc(-1*max(5vw,18px));padding:4px max(5vw,18px) 14px;scroll-padding-inline:max(5vw,18px);scrollbar-width:none}
+ .trio::-webkit-scrollbar{display:none}
+ .trio .p{flex:0 0 84%;scroll-snap-align:start}
+ .dots{display:flex;justify-content:center;gap:2px}
+ .dots button{width:24px;height:24px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+ .dots button::after{content:"";width:7px;height:7px;border-radius:50%;background:#d1d6db}
+ .dots button[aria-pressed=true]::after{width:18px;border-radius:4px;background:var(--greenL)}
+ .segtabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:16px;padding:4px;border-radius:14px;background:#f2f4f6}
+ .segtabs button{min-height:42px;border:0;border-radius:11px;background:none;color:var(--mute);font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+ .segtabs button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+ .flow{grid-template-columns:minmax(0,1fr);margin-top:8px}
+ .flow .sc:not(.on){display:none}
+ .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .num{padding:12px 14px}
+ .num b{font-size:15px}
+ .tgrid{grid-template-columns:minmax(0,1fr)}
+ .faq{padding:2px 18px}
+}
+@media(min-width:761px){.cta{display:none}footer{padding-bottom:40px}}
+@media(max-width:420px){.row{grid-template-columns:104px minmax(0,1fr);gap:12px;padding:12px}}
+.dp summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700;min-height:28px}
+.dp summary::-webkit-details-marker{display:none}
+.dp summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .15s;opacity:.6}
+.dp[open] summary::after{transform:rotate(-135deg)}
+.dp .ii{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;font-size:13px;font-weight:800;font-style:normal}
+.dpm{margin:14px 0 0;font-size:16px;font-weight:700}
+.dps{margin:6px 0 0;font-size:14px;line-height:1.7}
+.dpb{display:inline-block;margin-top:14px;padding:6px 12px;border:1.5px solid currentColor;border-radius:8px;font-size:13px;font-weight:800;letter-spacing:.02em}
+.dpz{padding:clamp(40px,6vw,64px) max(5vw,18px) 0}
+.dp{background:#f7f8fa;border-radius:var(--r);padding:22px 24px;color:var(--ink)}
+.dps{color:var(--sub)}.dpb{color:#555b63}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+ <div class="hcard">
+  <svg class="curve" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 520 C 160 380, 260 640, 430 560 S 700 300, 820 420 S 960 640, 1060 470" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".55"/><path d="M780 -20 C 900 120, 760 220, 880 320" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".55"/></svg>
+  <div class="stamp" role="note" aria-label="사내한 내부 직원용 자료"><b>사내한</b><span>내부 직원용</span></div>
+  <p class="eyebrow">교보 보증형 실적배당보험 · IRP 전용 연금상품</p>
+  <h1>연금의 <em>완성</em></h1>
+  <p class="sub">20년간 연금 지급을 보증하고, 투자 성과에 따라<br class="dbr"> <b>연금 지급 기간이 더 길어질 수 있는</b> 상품입니다.</p>
+  <div class="hviz" aria-label="‘보증형’ 선택 시 월 연금액을 20년간 지급보증하고, 적립금이 남으면 추가 지급하는 구조">
+   <span class="tip t1">월 연금액 <em>20년 지급보증</em></span>
+   <span class="tip t2">적립금 남으면 <em>추가 지급</em></span>
+   <div class="hbars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i></div>
+   <div class="hax"><span>연금개시</span><span>20년(240회)</span><span>이후</span></div>
+  </div>
+  <p class="hnote">‘보증형’ 선택 시 · 중도해지 시 원금손실 가능</p>
+ </div>
+ <div class="feat">
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#e9f6e6"/><path d="M20 9l9 3.5v6.8c0 5.6-3.8 9.7-9 11.7-5.2-2-9-6.1-9-11.7v-6.8z" fill="#3b9b46"/><path d="M15.5 20l3.2 3.2 6-6.2" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><p style="margin:0"><b>20년 연금지급보증</b><span>투자 손실이 나도 월 연금액을 20년간 지급보증</span></p></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#e9f6e6"/><rect x="10" y="21" width="5" height="9" rx="1.5" fill="#9fd47c"/><rect x="17.5" y="16" width="5" height="14" rx="1.5" fill="#5a95ea"/><rect x="25" y="11" width="5" height="19" rx="1.5" fill="#3b9b46"/></svg><p style="margin:0"><b>투자 수익 추구</b><span>국내외 주식·채권 분산투자 · 주식 50% 이내</span></p></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#e9f6e6"/><circle cx="20" cy="20" r="10" fill="#121c72"/><path d="M15.5 16l2 8 2.5-6 2.5 6 2-8M14.5 20h11" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><p style="margin:0"><b>IRP 수수료 면제</b><span>운용·자산관리수수료 면제 · 보증비용 등 별도</span></p></div>
+ </div>
+</header>
+<nav class="nav" aria-label="바로가기"><div class="in"><div class="links"><a href="#complete">상품 한눈에</a><a href="#types">이런 분께 추천</a><a href="#library">콘텐츠 공유</a><a href="#qa">상담 Q&amp;A</a></div></div></nav>
+
+<section class="band hero" id="complete">
+<div class="wrap">
+ <p class="eb">연금 3총사에 새로 합류한 보증형</p>
+ <h2>상품 한눈에</h2>
+
+ <div class="trio" aria-label="교보생명 퇴직연금 연금 3총사">
+  <div class="p c"><span class="k"><span class="new">NEW</span>연금 3총사 ①</span><h3>보증형 실적배당형<small>보증형 실적배당보험</small></h3><span class="v">투자 수익<sup>1)</sup> + 연금지급보증<sup>2)</sup></span><span class="for">안정적으로 연금을 받으면서 계속 운용하고 싶은 분</span></div>
+  <div class="p b"><span class="k">연금 3총사 ②</span><h3>투자형<small>신탁계약연금</small></h3><span class="v">연금으로 ETF 투자까지!</span><span class="for">연금을 받으면서 계속 운용하고 싶은 분</span></div>
+  <div class="p a"><span class="k">연금 3총사 ③</span><h3>보장형<small>연금전환특약</small></h3><span class="v">종신까지 연금 수령 가능</span><span class="for">평생 안정적으로 연금을 받고 싶은 분</span></div>
+ </div>
+ <div class="dots" id="dots" role="group" aria-label="연금 3총사 넘기기"><button aria-label="1번 카드" aria-pressed="true"></button><button aria-label="2번 카드" aria-pressed="false"></button><button aria-label="3번 카드" aria-pressed="false"></button></div>
+
+ <div class="segtabs" role="group" aria-label="시나리오"><button id="tGain" aria-pressed="true">수익이 발생한 경우</button><button id="tLoss" aria-pressed="false">손실이 발생한 경우</button></div>
+ <div class="flow">
+  <div class="sc gain on"><h3><i>+</i>수익이 발생한 경우</h3><p>20년 후에도 적립금이 남아 있으면 연금 추가 지급</p><div class="bars" id="barGain"></div><div class="axis"><span>연금개시</span><span>20년 이후 적립금 소진 시까지</span></div></div>
+  <div class="sc loss"><h3><i>−</i>손실이 발생한 경우</h3><p>투자 손실이 있어도 20년간 연금 지급을 보증</p><div class="bars" id="barLoss"></div><div class="axis"><span>연금개시</span><span>20년 보증</span></div></div>
+ </div>
+ <p class="key">보증하는 것은 ‘연금 지급’입니다. 원금이나 수익률 보장이 아닙니다.<small>임의해지하면 그 시점의 적립금을 지급하므로 원금손실이 생길 수 있습니다.</small></p>
+ <div class="nums">
+  <div class="num"><span>가입 나이</span><b>만 50~80세</b><small>일시납 · 적립금 일부도 가능</small></div>
+  <div class="num"><span>연금 개시</span><b>만 55~80세</b><small>거치기간 최대 5년</small></div>
+  <div class="num"><span>월 연금액</span><b>기준금액 ÷ 240</b><small>매월 25일 동일금액 지급</small></div>
+  <div class="num"><span>지급보증</span><b>240회 · 20년</b><small>연금 개시일부터 · 약관상 조건 충족 시</small></div>
+  <div class="num"><span>운용</span><b>주식 50% 이내</b><small>글로벌연금배당50 · 4등급(보통위험)</small></div>
+  <div class="num"><span>비용</span><b>보증 0.100% · 운용 0.725%</b><small>연 기준 · IRP 운용·자산관리수수료 면제</small></div>
+ </div>
+ <details class="fine"><summary>각주·유의사항 보기</summary><p>1) 특별계정 운용실적에 따라 달라지며, 20년 후에도 적립금이 남으면 연금을 추가 지급합니다. 원금손실이 발생할 수 있습니다. 2) ‘보증형’ 선택 시 월 연금액을 20년(240회) 지급보증하며 보증비용이 별도 발생합니다. 연금 수령방식 3가지 유형 중 본인 상황에 맞게 전부 또는 일부를 선택할 수 있습니다. 보증형 실적배당보험·신탁계약연금은 평생 지급이 보증되는 종신연금이 아닙니다.</p><p>월 연금액 = 연금기준금액 ÷ 240 (연금기준금액은 최초 납입금액과 연금개시일 특별계정적립금 중 큰 금액). ‘보증형’ 선택 시 설명이며, ‘미보증형’ 선택 시 연금액은 보증되지 않습니다. 보증비용 별도 발생.</p></details>
+</div>
+</section>
+
+<section class="band types" id="types">
+<div class="wrap">
+ <p class="eb">상담 대상 고객</p>
+ <h2>이런 분들에게 추천 드립니다</h2>
+ <div class="tgrid" id="tgrid"></div>
+</div>
+</section>
+
+<section class="band" id="library">
+<div class="wrap">
+ <p class="eb">준법심의 완료 콘텐츠</p>
+ <h2>콘텐츠 공유</h2>
+ <p class="lead">모두 준법심의를 마친 콘텐츠입니다. <b>보내기</b>를 누르면 링크 하나가 든 카톡 메시지가 만들어져 썸네일 카드로 보입니다.</p>
+ <div class="list" id="list"></div>
+ <p class="soon">준비 중 · 카드뉴스 · 유튜브 팩트체크 · 법인매니저 매뉴얼(내부용)</p>
+</div>
+</section>
+
+<section class="band qa" id="qa">
+<div class="wrap">
+ <p class="eb">사내 교육 자료 기반</p>
+ <h2>상담 Q&amp;A</h2>
+ <p class="lead">사내 교육용 Q&amp;A 29문항과 상담 시 주의사항을 주제별로 정리했습니다. <span class="tbd">확정 전</span> 표시는 세부 기준이 아직 확정되지 않은 내용입니다.</p>
+ <div class="chips" id="chips" role="group" aria-label="Q&amp;A 주제"></div>
+ <div class="faq" id="faq"></div>
+</div>
+</section>
+
+<section class="dpz" aria-label="예금자보호 안내"><div class="wrap">
+ <details class="dp"><summary><span class="ii" aria-hidden="true">i</span>예금자보호 안내</summary>
+  <p class="dpm">이 금융상품은 예금자보호법에 따라 보호되지 않습니다.</p>
+  <p class="dps">보증형 실적배당보험은 특별계정에서 운용되며, 운용실적에 따른 이익과 손실은 가입자에게 귀속됩니다. ‘보증형’ 선택 시 보증하는 것은 지급보증기간(20년) 중 월 연금액 지급이며, 원금이나 수익률을 보장하지 않습니다. 중도해지 시 해지환급금은 납입보험료보다 적을 수 있습니다.</p>
+  <span class="dpb">예금자보호 비대상 상품</span>
+ </details>
+</div></section>
+<footer>
+ <p><b style="color:var(--sub)">작성기준일 2026.12.09</b></p>
+ <p>심의·확인 · 상품안내장: 생명보험협회 심의필 제2026-12924호(2026.11.26~2027.11.25), 준법감시인확인필 4-2611-10 · 광화문편지: 생명보험협회 심의필 제2026-12923호(2026.11.26~2027.11.25), 준법감시인확인필 4-2611-9 · 은퇴동향리포트 제25호: 준법감시인확인필 4-2611-12 · 유튜브 영상: 준법심의 완료 · 상담 Q&amp;A: 사내 교육용 보증형 실적배당보험 Q&amp;A(2026.11) 기준</p>
+ <p>보증형 실적배당보험은 특별계정에서 운용되며 운용실적에 따른 이익과 손실은 가입자에게 귀속됩니다. 중도해지 시 지급보증이 종료되며 해지환급금은 납입보험료보다 적을 수 있습니다. 이 금융상품은 예금자보호법에 따라 보호되지 않습니다. 법인매니저 내부용 자료입니다.</p>
+</footer>
+
+<div class="cta"><div class="in"><a class="btn" href="#qa">상담 Q&amp;A</a><a class="btn go" href="#library">콘텐츠 카톡 보내기</a></div></div>
+<div class="modal" id="send" role="dialog" aria-modal="true" aria-label="카톡 보내기">
+ <div class="box">
+  <div class="hd"><b>카톡 보내기</b><button class="btn" data-close>닫기</button></div>
+  <div class="chat"><div class="bubble" id="sBubble"></div><div id="sCard"></div></div>
+  <div class="two"><button class="btn go" id="sCopy">메시지 복사</button><button class="btn" id="sShare">공유하기</button></div>
+  <p class="small" style="margin:0">링크가 하나라 카톡에서 썸네일 카드가 함께 보입니다. 휴대폰 브라우저에서는 공유하기로 카카오톡을 바로 고를 수 있습니다.</p>
+ </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const YT='https://www.youtube.com/';
+const PDF='https://psyops42-art.github.io/kyobo-pension-tool/brochure.pdf';
+const EVENT_END=new Date(2026,11,13,23,59,59);
+const DISC='※ ‘보증형’ 선택 시 기준입니다. 특별계정 운용실적에 따른 이익과 손실은 가입자에게 귀속되며, 중도해지 시 해지환급금은 납입보험료보다 적을 수 있습니다. 이 금융상품은 예금자보호법에 따라 보호되지 않습니다.';
+const C={
+ ad:{type:'광고 25초',title:'연금 받으면서 투자도 계속할 수 있다면?',vid:'vlTa2Slrtbc',href:YT+'shorts/vlTa2Slrtbc',len:'0:24',host:'youtube.com',note:'상품 한눈에'},
+ s1:{type:'쇼츠',title:'투자도 하고 연금액도 지키는 방법이 있다?',vid:'l5NtnY8p70g',href:YT+'shorts/l5NtnY8p70g',len:'1:03',host:'youtube.com',note:'은퇴참견 EP.5 발췌'},
+ s2:{type:'쇼츠',title:'최고의 연금상품? 하나만 고를 필요 없습니다',vid:'lXty50-RlxI',href:YT+'shorts/lXty50-RlxI',len:'0:24',host:'youtube.com',note:'연금 3총사 조합'},
+ ep5:{type:'영상',title:'은퇴참견 EP.5 인출기투자 완전판',vid:'feDlmDm3ANg',href:YT+'watch?v=feDlmDm3ANg&t=781s',len:'27:56',host:'youtube.com',note:'13:01 보증형 설명부터 재생'},
+ ev:{type:'이벤트',title:'출시 기념 퀴즈 이벤트 (커피 100명)',vid:'KrGLaHtwylI',href:YT+'watch?v=KrGLaHtwylI',len:'0:24',host:'youtube.com',note:'12.13까지 · 당첨 발표 12.17',end:EVENT_END},
+ gw:{type:'광화문편지',title:'연금의 완성! 교보생명 보증형 실적배당보험',img:'https://k.kakaocdn.net/dn/mqCFh/dJMcaieTjki/WPLpayp53Jmd6AZDVqFONk/img_l.jpg',href:'https://pf.kakao.com/_swArj/115481591',host:'pf.kakao.com',note:'카드 8장 · 넘겨 보는 안내'},
+ rep:{type:'은퇴동향리포트',title:'퇴직연금, 받는 동안에도 굴린다?',href:'https://news.kyobo.com/%EC%9D%80%ED%87%B4-%EB%8F%99%ED%96%A5-%EB%A6%AC%ED%8F%AC%ED%8A%B8-%EB%B3%B4%EC%A6%9D%ED%98%95-%EC%8B%A4%EC%A0%81%EB%B0%B0%EB%8B%B9%EB%B3%B4%ED%97%98/',host:'news.kyobo.com',note:'제25호 · 55세 퇴직자 사례',warn:'리포트 속 ‘연 5%’는 가정 예시입니다. 확정·보장 수익률로 안내하지 마세요.'},
+ leaf:{type:'상품안내장',title:'교보 보증형 실적배당보험 상품안내장',href:'https://psyops42-art.github.io/kyobo-pension-tool/brochure.pdf',host:'PDF 원본',note:'PDF 10쪽 · 유의사항 포함'}
+};
+const ORDER=['leaf','ad','s1','s2','ep5','gw','rep','ev'];
+const TYPES=[
+ {who:'안정성과 수익성을<em> 모두 추구하는 분</em>',say:'연금기준금액으로 계산한 월 연금액을 20년간 지급보증, 보증기간 이후 투자수익 발생 시 연금 추가 지급까지! 안정성과 수익성을 동시에.',hook:'안정성과 수익성, 둘 다 챙기고 싶으시다면 짧은 영상으로 먼저 확인해 보세요.',id:'ad'},
+ {who:'투자하고 싶지만<em> 투자 경험이 적은 분</em>',say:'교보생명의 전문가들이 적립금을 직접 운용합니다. 국내외 주식 및 관련 집합투자증권 50% 이내, 국내외 채권 등 50% 이상.',hook:'투자는 하고 싶은데 직접 운용이 부담되신다면 이 영상을 참고해 보세요.',id:'s1'},
+ {who:'연금 수령액을<em> 보장받고 싶은 분</em>',say:'투자 결과와 관계없이 보증기간 동안 약속된 연금을 지급해 안정적인 노후를 보낼 수 있도록!',hook:'투자 결과와 관계없이 연금을 안정적으로 받는 방법, 카드 안내로 쉽게 확인해 보세요.',id:'gw'},
+ {who:'연금개시 전 투자하면서<em> 원금을 지키고 싶은 분</em>',say:'최대 5년간 거치기간을 둘 수 있어 해당 기간 동안 운용 수익을 얻을 수 있고, 손실을 본 경우 최초 납입금액을 연금지급액으로 적용!',hook:'연금 개시 전까지 투자를 이어가는 방법, 사례로 쉽게 풀어 쓴 리포트를 참고해 보세요.',id:'rep'}
+];
+const TOPICS=['상품 구조·보증','연금액','가입·개시·거치','IRP 조합','운용·비용','해지·사망','가입 절차','상담 시 주의사항'];
+const FAQ=[
+ {t:0,q:'보증형 실적배당보험은 어떤 상품인가요?',a:'적립금을 펀드로 계속 운용하면서, 약관상 조건을 충족하면 정해진 월 연금액을 240회(20년) 동안 지급보증하는 상품입니다. 운용 성과에 따라 보증기간 이후에도 연금을 받을 수 있습니다.',show:'gw'},
+ {t:0,q:'무엇을 보증하나요? 해지해도 원금이 보장되나요?',a:'보증 대상은 약관에 따른 연금 지급입니다. 임의해지하면 해지 당시 적립금을 지급하므로 원금손실이 생길 수 있습니다. 보증되는 것: 월 연금 240회 지급, 개시 시 연금기준금액의 하한(최초 가입금액). 보증되지 않는 것: 해지 시 원금, 수익률, 20년 이후의 지급.'},
+ {t:0,q:'투자손실로 적립금이 소진돼도 연금이 나오나요?',a:'나옵니다. 가입자가 생존하고 계약을 유지하는 등 약관상 조건을 충족하면, 적립금이 소진되더라도 정해진 월 연금을 240회까지 지급합니다.',page:3},
+ {t:0,q:'20년(240회)을 다 받으면 어떻게 되나요?',a:'지급보증은 끝납니다. 적립금이 남아 있으면 같은 월 연금액을 계속 지급하고, 잔액이 월 연금액보다 적어지면 남은 금액을 지급한 뒤 계약이 종료됩니다. 보증비용은 더 이상 빠지지 않지만 특별계정 운용보수는 계속 발생합니다. 종신연금이 아닙니다.'},
+ {t:1,q:'월 연금액은 어떻게 정해지나요?',a:'최초 가입금액과 연금개시일 적립금 중 큰 금액(연금기준금액)을 240으로 나눕니다. 매월 25일에 지급합니다. 예) 가입 1억 2,000만원: 개시 시 적립금 9,600만원이면 월 50만원, 1억 4,000만원이면 월 약 58만 3,333원.',page:3},
+ {t:1,q:'적립금과 연금기준금액은 어떻게 다른가요?',a:'적립금은 투자손익과 비용이 반영된 실제 운용 금액이고, 연금기준금액은 월 연금액을 정하는 기준 금액입니다. 해지하면 연금기준금액이 아니라 적립금을 받습니다.'},
+ {t:1,q:'운용수익이 좋으면 월 연금액도 늘어나나요?',a:'아닙니다. 개시 때 정해진 월 연금액은 그대로이고, 성과가 좋으면 20년 이후에도 적립금이 남아 지급기간이 늘어날 수 있습니다. 다만 개시 전 거치기간에 적립금이 늘면 연금기준금액이 커져 월 연금액도 커집니다.'},
+ {t:2,q:'몇 세부터 가입하고 연금을 받을 수 있나요?',a:'가입은 만 50~80세, 연금개시는 만 55~80세입니다. 연금전환특약·신탁계약연금은 만 55세부터 가입할 수 있어, 50대 초반 고객도 미리 가입해 거치해 둘 수 있다는 점이 다릅니다.',page:6},
+ {t:2,q:'투자성향이 안정형인 고객도 가입할 수 있나요?',a:'기본 대상은 중립형 이상입니다(펀드 4등급 보통위험). 안정형·안정추구형·미진단 고객은 ‘자발적 금융투자상품 거래 확인’ 절차를 거쳐 가입할 수 있습니다. ‘누구나 가입 가능’으로 단정하지 않습니다.'},
+ {t:2,q:'개시일과 최초 지급일은 어떻게 다른가요?',a:'개시일은 연금기준금액을 계산하는 날, 최초 지급일은 실제로 받는 날로 개시일 한 달 뒤입니다. 거치 없이 M월에 신청하면 M+1월 25일 개시, M+2월 25일 첫 지급입니다. 고객 신청서에는 최초 지급일을 중심으로 적습니다.',tbd:'출시월 신청 건 일정'},
+ {t:2,q:'가입 후 개시일을 바꾸거나 늦출 수 있나요?',a:'바꿀 수 없습니다. 늦추려면 기존 보증형을 매도·해지하고 원하는 시점에 다시 가입해야 하며, 해지하면 보증이 사라지고 그 시점 적립금으로 정산됩니다.'},
+ {t:2,q:'거치기간은 얼마나 둘 수 있나요?',a:'최대 5년입니다. 모바일에서는 최초 지급일을 약 1년 범위에서 고르고, 더 긴 거치는 서면 신청으로 처리합니다. 연금은 만 55세 이상부터 받으므로 연령 조건도 함께 맞아야 합니다.',tbd:'모바일 선택 범위'},
+ {t:2,q:'거치기간을 두면 무엇이 좋은가요?',a:'개시 때 적립금이 가입금액보다 줄었으면 최초 가입금액을, 늘었으면 늘어난 적립금을 연금기준금액으로 씁니다. 연금 산정 기준의 하방 보증일 뿐, 거치 중 해지환급금의 원금 보장은 아닙니다.',page:4},
+ {t:2,q:'거치기간도 20년 보증기간에 포함되나요?',a:'포함되지 않습니다. 20년 지급보증은 연금 개시일부터 적용됩니다. 예) 만 50세 가입·5년 거치 → 만 55~75세 지급보증 → 이후 적립금 소진 시까지.'},
+ {t:3,q:'IRP를 해지해야 가입할 수 있나요?',a:'아닙니다. IRP는 유지하고, 신탁으로 운용하던 자산 일부 또는 전부를 매도해 보증형으로 바꾸는 구조입니다.'},
+ {t:3,q:'연금전환특약·신탁계약연금·보증형을 함께 쓸 수 있나요?',a:'세 가지를 함께 쓸 수 있습니다. 예) IRP 보험자산 3,000만원은 연금전환특약, 신탁자산 5,000만원은 신탁계약연금, 신탁자산 2,000만원은 보증형. 연금의 완성 메시지와 연결되는 핵심 포인트입니다.',page:4},
+ {t:3,q:'신탁계약연금을 받고 있는 고객도 가입할 수 있나요?',a:'가능합니다. 신탁 안 상품 일부를 매도해 보증형으로 바꿉니다. 기존 연금이 금액지정형인지 기간지정형인지에 따라 기존 연금의 지급기간이나 지급액이 달라질 수 있어 함께 안내합니다.'},
+ {t:3,q:'보증형과 미보증형은 무엇이 다른가요?',a:'운용 펀드는 같습니다. 미보증형은 보증비용(연 0.100%)이 없는 대신, 적립금이 소진되면 연금 지급을 보증하지 않습니다.',page:6},
+ {t:3,q:'유형을 바꾸거나 추가로 가입할 수 있나요?',a:'보증형 → 미보증형 전환은 적립금 전액일 때 가능하고, 미보증형 → 보증형은 불가합니다. 추가 가입은 처음 가입한 유형으로만 할 수 있고, 보증형 보유 중 미보증형 신규 가입은 불가합니다.',tbd:'여러 건 중 일부만 전환할 때'},
+ {t:3,q:'보증형을 여러 번 나눠 가입할 수 있나요?',a:'가능합니다. 계약별 관리번호로 구분하며, 가입·개시 시점에 따라 계약마다 월 연금액이 달라질 수 있습니다.'},
+ {t:4,q:'어떤 펀드로 운용하나요?',a:'교보 퇴직연금 글로벌연금배당50(보증형/미보증형) 단일 펀드로 운용합니다. 4등급(보통위험), 국내외 주식 50% 이내·채권 및 유동자산 50% 이상이며 배당·인컴 자산을 활용합니다. 50%는 상한이지 늘 50%를 유지한다는 뜻이 아닙니다.',page:8},
+ {t:4,q:'IRP 수수료가 면제되면 비용이 전혀 없나요?',a:'아닙니다. 보증형 가입분의 IRP 운용·자산관리수수료는 면제되지만, 보증비용 연 0.100%(거치기간부터 차감, 20년 지급보증이 끝나면 종료)와 특별계정 운용보수 연 0.725%(기준가에 반영, 보증기간 이후에도 발생)는 따로 발생합니다.',page:6},
+ {t:5,q:'임의해지하면 자금은 어떻게 처리되나요?',a:'보증형을 매도하고 해지 시점의 적립금을 신탁계약 안 현금성 자산으로 옮깁니다. 보증 기능은 소멸하며, 적립금 기준이라 원금손실이 생길 수 있습니다.'},
+ {t:5,q:'수익이 났을 때 해지하고 다시 가입할 수 있나요?',a:'가능합니다. 재가입 금액이 커지면 새 계약의 연금기준금액도 커질 수 있지만 자동 증액 기능은 아닙니다. 매도·가입 처리 기간(약 8영업일)의 기준가 변동과 새 계약의 개시일을 함께 따져야 하고, 기존 지급보증은 해지로 종료됩니다.',page:9,tbd:'처리기간'},
+ {t:5,q:'가입자가 사망하면 얼마를 지급하나요?',a:'연금 개시 전: 최초 가입금액과 사망 당시 적립금 중 큰 금액. 보증기간(20년) 중: ‘연금기준금액 − 이미 지급한 연금 합계’와 사망 당시 적립금 중 큰 금액. 20년 이후: 남은 적립금. 예) 기준금액 1억 2,000만원, 받은 연금 3,000만원, 적립금 8,000만원 → 9,000만원 지급.',page:6},
+ {t:6,q:'신청금액과 실제 가입금액이 다를 수 있나요?',a:'다를 수 있습니다. 기준가 변동에 대비해 신청금액의 110%를 매도합니다. 매도대금이 더 많으면 신청금액만 가입하고 남는 금액은 현금성 자산으로 두며, 더 적으면 실제 확보된 금액으로 가입합니다.',tbd:'110% 매도 기준'},
+ {t:6,q:'모바일 가입과 서면 가입은 절차가 어떻게 다른가요?',a:'서면: 신청서 접수 → 안내 알림톡 → 해피콜 완료 → 지정 상품 매도 → 보증형 가입 → 증서·완료 안내. 해피콜에 동의하지 않거나 통화가 안 되면 신청이 자동 취소될 수 있고, 해피콜에서 안내되는 담당자 이름이 실제 설명자와 같은지 미리 확인합니다. 모바일·홈페이지는 해피콜 없이 진행합니다.'},
+ {t:6,q:'가입 내역과 수령 계좌는 어디서 확인하나요?',a:'신탁계약연금과 같은 연금 수령 계좌를 씁니다. 가입 내역은 신탁계약연금 조회 화면의 ‘보증형 가입정보’ 탭에서 관리번호별로 봅니다. 모바일에서는 ‘IRP연금’ 아래 신탁과 보증형(수익률 포함)이 함께 표시됩니다.',tbd:'화면 명칭'}
+];
+const SAY=[
+ ['“원금 보장 상품이에요”','약관 조건을 충족하면 20년(240회) 연금 지급을 보증합니다. 해지하면 그 시점 적립금을 드립니다.'],
+ ['“5% 정도 수익이 나요”','확정·보장 수익률은 없습니다. 운용 성과에 따라 20년 이후 받는 기간이 달라집니다. 숫자가 필요하면 안내장 7쪽 가정별 예시를 보여 드리고, 리포트의 ‘연 5%’도 가정이라고 분명히 말합니다.'],
+ ['“수익 나면 월 연금이 늘어요”','개시 후 월 연금액은 그대로이고, 성과는 받는 기간에 반영됩니다.'],
+ ['“거치 중에도 원금은 지켜져요”','연금기준금액이 최초 가입금액 아래로 내려가지 않는다는 뜻입니다. 해지하면 적립금 기준입니다.'],
+ ['“수수료가 없어요”','IRP 운용·자산관리수수료만 면제이고, 보증비용(연 0.100%)과 특별계정 운용보수(연 0.725%)는 발생합니다.'],
+ ['“누구나 가입할 수 있어요”','중립형 이상이 기본이며, 안정형 등은 별도 확인 절차를 거칩니다.'],
+ ['“평생 받는 연금이에요”','20년은 지급보증, 이후는 적립금이 남아 있는 동안 지급합니다. 종신연금이 아닙니다.']
+];
+const $=s=>document.querySelector(s);
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const now=new Date();
+const live=id=>!(C[id].end&&now>C[id].end);
+const play='<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="rgba(255,255,255,.18)"/><path d="M11 8.5l8 5.5-8 5.5z" fill="#fff"/></svg>';
+const TH=['leaf','ad','s1','s2','ep5','ev','gw','rep'];
+function thumb(id){const c=C[id];const src=TH.includes(id)?'th/'+id+'.jpg':'';
+ return '<div class="th">'+(src?'<img src="'+src+'" alt="" loading="lazy" onerror="this.remove()">':'')+'<div class="fb"><b>'+esc(c.type)+'</b>'+(c.vid?play:'<span class="small" style="color:#dfe8ff">'+esc(c.host||'')+'</span>')+'</div>'+(c.len?'<span class="len">'+c.len+'</span>':'')+'</div>'}
+const viewBtn=id=>'<a class="btn" href="'+C[id].href+'" target="_blank" rel="noopener">보기</a>';
+const sendBtn=(id,t)=>'<button class="btn go" data-send="'+id+'"'+(t!=null?' data-type="'+t+'"':'')+'>카톡 보내기</button>';
+
+let b='';for(let i=0;i<20;i++)b+='<span></span>';
+$('#barLoss').innerHTML=b+'<span class="o"></span><span class="o"></span><span class="o"></span><span class="o"></span>';
+$('#barGain').innerHTML=b+'<span class="x"></span><span class="x"></span><span class="x"></span><span class="x"></span>';
+
+$('#tgrid').innerHTML=TYPES.map((t,i)=>{const c=C[t.id];return '<article class="t"><h3>'+t.who+'</h3><p class="say">'+esc(t.say)+'</p><div class="rec">'+thumb(t.id)+'<div><b>'+esc(c.title)+'</b><span>'+esc(c.type)+' · '+esc(c.note)+'</span>'+(c.warn?'<span class="warn">'+esc(c.warn)+'</span>':'')+'</div></div><div class="acts">'+viewBtn(t.id)+sendBtn(t.id,i)+'</div></article>'}).join('');
+$('#list').innerHTML=ORDER.filter(live).map(id=>{const c=C[id];return '<div class="row">'+thumb(id)+'<div class="info"><b>'+esc(c.title)+'</b><span>'+esc(c.type)+' · '+esc(c.note)+'</span>'+(c.warn?'<span class="warn">'+esc(c.warn)+'</span>':'')+'<div class="acts">'+viewBtn(id)+sendBtn(id)+'</div></div></div>'}).join('');
+SAY.forEach(([n,y])=>FAQ.push({t:7,q:n.replace(/[“”]/g,'‘').replace(/^‘/,'‘').replace(/‘$/,'’')+'라고 안내해도 되나요?',a:'그렇게 단정하지 않습니다. '+y}));
+let topic=0;
+const faqItem=f=>'<details><summary>'+esc(f.q)+(f.tbd?'<span class="tbd">확정 전</span>':'')+'</summary><p>'+esc(f.a)+'</p>'+(f.tbd?'<p class="small">확정 전 항목: '+esc(f.tbd)+'</p>':'')+(f.show?'<button class="btn show" data-send="'+f.show+'">함께 보낼 자료 · '+esc(C[f.show].type)+'</button>':f.page?'<a class="btn show" href="'+PDF+'#page='+f.page+'" target="_blank" rel="noopener">안내장 '+f.page+'쪽 보기</a>':'')+'</details>';
+function renderFaq(){$('#chips').innerHTML=TOPICS.map((t,i)=>'<button class="chip" data-topic="'+i+'" aria-pressed="'+(i===topic)+'">'+t+' '+FAQ.filter(f=>f.t===i).length+'</button>').join('');$('#faq').innerHTML=FAQ.filter(f=>f.t===topic).map(faqItem).join('')}
+renderFaq();
+$('#chips').addEventListener('click',e=>{const c=e.target.closest('[data-topic]');if(c){topic=+c.dataset.topic;renderFaq()}});
+
+function msg(id,t){const c=C[id];const hook=t!=null?TYPES[t].hook:(id==='leaf'?'교보 보증형 실적배당보험 상품안내장(PDF)을 보내 드립니다. 가입 전 꼭 확인하실 유의사항은 마지막 10쪽에 있습니다.':id==='ev'?'교보생명 퇴직연금 신상품 출시 기념 퀴즈 이벤트가 12월 13일까지 진행됩니다. 영상을 보시고 댓글로 정답을 남겨 주시면 추첨으로 100분께 커피 쿠폰을 드립니다.':'교보생명 퇴직연금 보증형 실적배당보험 관련 '+c.type+'을(를) 보내 드립니다.');
+ return ['[교보생명 퇴직연금]','안녕하세요, 교보생명 퇴직연금입니다.','',hook,'','연금의 완성! 교보 보증형 실적배당보험은 20년간 연금 지급을 보증하고, 투자 성과에 따라 연금 지급 기간이 더 길어질 수 있는 IRP 전용 연금상품입니다.','','▶ '+c.title,c.href,'','궁금하신 점은 편하게 회신 주세요.','',...(id==='rep'?['※ 리포트에 나오는 연 5% 등 수익률은 이해를 돕기 위한 가정이며, 확정되거나 보장된 수익률이 아닙니다.']:[]),DISC].join('\n')}
+let curText='';
+function openSend(id,t){curText=msg(id,t);const c=C[id];
+ $('#sBubble').innerHTML=esc(curText).replace(/(https:\/\/[^\s]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
+ $('#sCard').innerHTML='<div class="lp">'+thumb(id)+'<div class="t">'+esc(c.title)+'</div><div class="u">'+esc(c.host)+'</div></div>';
+ $('#send').classList.add('on');$('#sCopy').focus()}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),2400)}
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}}
+$('#sCopy').addEventListener('click',async()=>toast(await copy(curText)?'복사했습니다. 카톡 대화창에 붙여 넣으세요':'메시지를 길게 눌러 복사하세요'));
+$('#sShare').addEventListener('click',async()=>{try{if(!navigator.share)throw 0;await navigator.share({text:curText})}catch(err){if(err&&err.name==='AbortError')return;toast(await copy(curText)?'이 화면에선 공유 창 대신 복사했습니다':'메시지를 길게 눌러 복사하세요')}});
+
+const closeAll=()=>document.querySelectorAll('.modal.on').forEach(m=>m.classList.remove('on'));
+document.addEventListener('click',e=>{
+ const s=e.target.closest('[data-send]');if(s){openSend(s.dataset.send,s.dataset.type!=null?+s.dataset.type:null);return}
+ if(e.target.closest('[data-close]')||e.target.classList.contains('modal'))closeAll();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll();});
+const secs=['complete','types','library','qa'].map(id=>document.getElementById(id));
+const navLinks=[...document.querySelectorAll('.nav .links a')];
+let navCur=-1,navTick=false;
+function navSync(){navTick=false;const off=(document.querySelector('.nav')?.offsetHeight||56)+24;let k=0;
+ secs.forEach((x,i)=>{if(x&&x.getBoundingClientRect().top-off<=0)k=i});
+ if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)k=secs.length-1;
+ if(k===navCur)return;navCur=k;navLinks.forEach((a,i)=>a.classList.toggle('on',i===k));
+ const a=navLinks[k],l=a&&a.parentElement;if(l){const x=a.offsetLeft-l.offsetLeft;if(x<l.scrollLeft||x+a.offsetWidth>l.scrollLeft+l.clientWidth)l.scrollTo({left:Math.max(0,x-8)})}}
+window.addEventListener('scroll',()=>{if(!navTick){navTick=true;requestAnimationFrame(navSync)}},{passive:true});
+window.addEventListener('resize',navSync);navSync();
+const trio=document.querySelector('.trio'),dots=[...document.querySelectorAll('#dots button')];
+trio.addEventListener('scroll',()=>{const cards=[...trio.children];const x=trio.scrollLeft;let k=0,best=1e9;cards.forEach((c,i)=>{const d=Math.abs(c.offsetLeft-trio.offsetLeft-x-0);if(d<best){best=d;k=i}});dots.forEach((d,i)=>d.setAttribute('aria-pressed',i===k))},{passive:true});
+dots.forEach((d,i)=>d.addEventListener('click',()=>{const c=trio.children[i];trio.scrollTo({left:c.offsetLeft-trio.offsetLeft-parseFloat(getComputedStyle(trio).paddingLeft),behavior:'smooth'})}));
+const setSc=g=>{document.querySelector('.sc.loss').classList.toggle('on',!g);document.querySelector('.sc.gain').classList.toggle('on',g);$('#tLoss').setAttribute('aria-pressed',!g);$('#tGain').setAttribute('aria-pressed',g)};
+$('#tLoss').addEventListener('click',()=>setSc(false));$('#tGain').addEventListener('click',()=>setSc(true));
+}
+</script>
+</body>
+</html>
